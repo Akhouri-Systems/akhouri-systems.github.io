@@ -64,6 +64,27 @@ main aside.cta{margin:64px 0;padding:46px;background:var(--ink);color:#f4f4f0;bo
 body>footer{border-top:1px solid var(--line);padding:40px 0;font:12px var(--mono);color:var(--mut)}body>footer .w{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}body>footer nav{display:flex;gap:20px;flex-wrap:wrap}body>footer a{text-decoration:none}body>footer a:hover{color:var(--ink)}
 @media(max-width:860px){.grid{grid-template-columns:1fr}header.top nav a:nth-child(n+4){display:none}header.top nav .st{display:inline}main aside.cta{padding:30px 22px}.ah{padding-bottom:44px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* APIC video tutorial */
+#dv{--b:#242428;--s:#0f0f11;--s2:#19191c;--m:#a3a3ab;display:flex;flex-direction:column;border:1px solid #26262a;border-radius:18px;background:#000;color:#f6f6f7;overflow:hidden;box-shadow:0 34px 80px -34px rgba(9,9,11,.6);font-family:'Segoe UI Variable','Segoe UI',Inter,system-ui,sans-serif;outline:0}
+#dv button{font:inherit;color:inherit;cursor:pointer;border:1px solid #2d2d32;background:#19191c;border-radius:8px}#dv button:hover{background:#2a2a2e}
+.dvb{display:flex;align-items:center;gap:8px;padding:8px 10px 8px 16px;background:var(--s);border-bottom:1px solid var(--b);font:600 11px var(--mono);letter-spacing:.1em}
+.dvt{flex:1;display:flex;align-items:center;gap:9px}.dvt::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff5f57}.dvb button{padding:6px 11px;font:600 11px var(--mono)!important;letter-spacing:.06em}
+#dv.min .dvbody{display:none}#dv.min .dvb{border-bottom:0}#dv.min .dvt::after{content:" · minimised"!important;color:var(--m)}
+#dv.max{position:fixed;inset:0;z-index:200;border-radius:0;border:0}#dv.max .dvbody{display:flex;flex-direction:column;flex:1;min-height:0}#dv.max #dvv{aspect-ratio:auto;flex:1;min-height:0}
+body.dvl{overflow:hidden}
+#dvv{position:relative;width:100%;aspect-ratio:1360/732;background:#050506;overflow:hidden;cursor:pointer}
+#dvp{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%!important;background:rgba(255,255,255,.93)!important;color:#000!important;font-size:28px;border:0!important;box-shadow:0 10px 40px rgba(0,0,0,.5);z-index:30;padding-left:6px}
+#dv.pl #dvp{display:none}
+.dvc{display:flex;align-items:center;gap:12px;padding:8px 14px;background:var(--s);border-top:1px solid var(--b);font:12px var(--mono)}
+#dvpl{width:34px;height:34px;border-radius:50%!important;flex:none}#dvr{flex:1;accent-color:#fff;min-width:0}#dvtm{color:var(--m);white-space:nowrap}
+.dvch{display:flex;gap:6px;flex-wrap:wrap;padding:8px 14px 12px;background:var(--s)}.dvch button{font:600 11px var(--mono)!important;padding:5px 11px;border-radius:999px!important}.dvch button.on{background:#fff!important;color:#000!important;border-color:#fff}
+#dvv video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;display:block}
+#dvcap{position:absolute;left:50%;bottom:4.5%;transform:translateX(-50%);max-width:86%;background:rgba(0,0,0,.78);border:1px solid #3d3d44;border-radius:12px;padding:9px 16px;text-align:center;pointer-events:none;z-index:5;transition:opacity .3s;backdrop-filter:blur(6px)}
+#dvcap strong{display:block;font-size:clamp(12px,1.6vw,18px)}#dvcap span{display:block;color:#c4c4cb;font-size:clamp(10px,1.2vw,14px)}
+#dv.max #dvcap strong{font-size:20px}#dv.max #dvcap span{font-size:15px}
+#dverr{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:24px;color:#c4c4cb;z-index:6;background:#000}
+#demo{scroll-margin-top:70px}
+@media(max-width:560px){.dvb button span{display:none}.dvch{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -208,8 +229,14 @@ body>footer{border-top:1px solid var(--line);padding:40px 0;font:12px var(--mono
 <header class="ah"><span class="chip">FREE · PORTABLE · NO TELEMETRY</span>
 <h1>APIC — Free Batch Image Converter &amp; Compressor</h1>
 <p class="lead">Edit, convert, compress and search your images in one portable Windows app — or open APIC Studio and do it straight in your browser. No installer, no account, no upload for the desktop app.</p>
-<p class="row"><a class="btn" data-dl="apic" href="/download/apic/">⬇ Download for Windows</a><a class="btn ghost" data-dl="apic-linux" href="/download/apic-linux/">⬇ Download for Linux</a><a class="btn ghost" href="https://apic-studio.vercel.app/" rel="noopener" target="_blank">✦ Open APIC Studio ↗</a><a class="btn ghost" href="#faq">FAQ</a></p>
+<p class="row"><a class="btn" data-dl="apic" href="/download/apic/">⬇ Download for Windows</a><a class="btn ghost" data-dl="apic-linux" href="/download/apic-linux/">⬇ Download for Linux</a><a class="btn ghost" href="https://apic-studio.vercel.app/" rel="noopener" target="_blank">✦ Open APIC Studio ↗</a><a class="btn ghost" href="#demo">▶ Watch demo</a><a class="btn ghost" href="#faq">FAQ</a></p>
 <p class="fine">Windows 10 / 11 · 64-bit · single portable .exe · Linux version available · last updated 2026-12-10</p></header>
+<section id="demo" aria-labelledby="dvh"><h2 id="dvh">See APIC in action</h2><p class="lead" style="margin-top:-12px">A real screen recording of APIC running on Windows: open a photo, auto-enhance, fine-tune, compare, crop, find the best export format, batch-convert a folder and search your images. Minimise it if you’d rather skip it, or maximise it to fill the whole tab.</p>
+<div id="dv" role="region" aria-label="APIC video tutorial" tabindex="-1">
+<div class="dvb"><span class="dvt">APIC TUTORIAL · <b id="dvd">1:35</b></span><button id="dvm" type="button" aria-expanded="true" aria-label="Minimise video">— <span>Minimise</span></button><button id="dvx" type="button" aria-label="Maximise video to fill the tab">⤢ <span>Maximise</span></button></div>
+<div class="dvbody"><div id="dvv"><video id="dvvid" muted playsinline preload="metadata" poster="apic-demo-poster.jpg" aria-label="APIC screen recording"><source src="apic-demo.mp4" type="video/mp4"></video><div id="dvcap" aria-live="off"></div><div id="dverr">The video could not be loaded. Make sure apic-demo.mp4 is in the same folder as this page.</div><button id="dvp" type="button" aria-label="Play video">▶</button></div>
+<div class="dvc"><button id="dvpl" type="button" aria-label="Play">▶</button><span id="dvtm">0:00 / 0:00</span><input id="dvr" type="range" min="0" max="1000" value="0" aria-label="Seek"></div>
+<div class="dvch" id="dvch"></div></div></div></section>
 <section aria-labelledby="f"><h2 id="f">What APIC does</h2><div class="grid"><article class="card"><h3>Edit mode — non-destructive editing</h3><p>Crop, resize, rotate and adjust brightness, contrast and saturation. Your originals stay untouched unless you choose to overwrite them.</p></article><article class="card"><h3>Convert mode — batch image converter</h3><p>Convert between PNG, JPG, WEBP, BMP, TIFF, ICO and more. Drop a whole folder and convert hundreds of images in a single pass.</p></article><article class="card"><h3>Compress mode — shrink file size</h3><p>Reduce image file size dramatically without visible quality loss, ideal for website uploads, email attachments and storage.</p></article><article class="card"><h3>Search mode — find images fast</h3><p>Search for images across your system by format, size or name instead of digging through folders.</p></article><article class="card"><h3>Drag and drop</h3><p>Drop any image or folder onto the window and APIC works out what to do next.</p></article><article class="card"><h3>APIC Studio — the browser version</h3><p>Need it on a phone or a PC that is not yours? APIC Studio runs in your browser with editing, conversion, compression, resizing and on-device background removal. No signup required.</p></article></div></section>
 <section aria-labelledby="h"><h2 id="h">How to batch convert images</h2><ol class="steps"><li>Download and extract the APIC zip, then run APIC.exe — or open APIC Studio in your browser.</li><li>Drag your images or a whole folder onto the window.</li><li>Open Convert and pick the target format, for example WEBP for websites or JPG for sharing.</li><li>Optionally add Compress to shrink the output, then start the batch and check the results.</li></ol></section>
 <section aria-labelledby="s"><h2 id="s">APIC at a glance</h2><div class="tw"><table class="specs"><tbody><tr><th scope="row">Platform</th><td>Windows 10 / 11, 64-bit (desktop) · any modern browser (web)</td></tr><tr><th scope="row">Install</th><td>None — single portable .exe</td></tr><tr><th scope="row">Price</th><td>Free</td></tr><tr><th scope="row">Opens</th><td>PNG, JPG, WEBP, BMP, TIFF, GIF, ICO, HEIC, AVIF</td></tr><tr><th scope="row">Modes</th><td>Edit · Convert · Compress · Search</td></tr><tr><th scope="row">APIC Studio (web)</th><td>apic-studio.vercel.app</td></tr></tbody></table></div></section>
@@ -227,5 +254,31 @@ body>footer{border-top:1px solid var(--line);padding:40px 0;font:12px var(--mono
 <script>addEventListener("mousemove",function(e){document.body.style.setProperty("--mx",e.clientX+"px");document.body.style.setProperty("--my",e.clientY+"px")},{passive:true})</script>
 <script src="/download/links.js"></script>
 <script>document.querySelectorAll('[data-dl]').forEach(a=>{const u=(window.DL||{})[a.dataset.dl];if(u)a.addEventListener('click',e=>{e.preventDefault();location.href=u})})</script>
+<script>
+(function(){
+var dv=document.getElementById('dv');if(!dv)return;
+var $=function(s){return dv.querySelector(s)},v=$('#dvvid'),vp=$('#dvv'),CH=[[0.8, "Open"], [5.4, "Auto enhance"], [8.97, "Adjust"], [16.77, "Compare"], [27.0, "Looks"], [35.3, "Crop"], [49.17, "Export"], [57.27, "Format Advisor"], [68.6, "Batch"], [85.13, "Search"], [91.77, "Studio"]],CP=[[0.8, "Open any photo", "Drag it onto the window, press Ctrl+O, or paste from the clipboard. Your original is never touched."], [5.4, "✦ Auto enhance", "One click analyses the photo and sets ordinary controls. Nothing is baked in, so you can fine-tune or undo."], [8.97, "Fine-tune with sliders", "Every slider also takes an exact number, and the histogram updates live."], [16.77, "Before / after in one click", "Split view lets you drag the divider across the photo."], [27.0, "One-click looks", "Looks set several adjustments at once, and it is still one undo step."], [35.3, "Crop for any platform", "Pick a ratio for Instagram, Stories, YouTube, passport photos and more."], [49.17, "Smart Export", "Pick a preset, then see the real encoded result before you save."], [57.27, "Format Advisor", "APIC encodes the photo several ways, measures the real quality of each, and recommends the smallest file that still looks identical."], [68.6, "Batch Studio", "Convert, compress and resize a whole folder in one pass. Originals are never modified."], [85.13, "Search images", "Find pictures on your computer by name, format or size. Nothing is uploaded."], [91.77, "Also free in your browser", "APIC Studio runs on any device with no install and no signup."]],cap=$('#dvcap'),lc=-1,lp=-1,seeking=false;
+function fm(s){s=Math.floor(s||0);return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
+var cc=$('#dvch');CH.forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=c[1];b.onclick=function(){v.currentTime=c[0]+.05;v.play()};cc.appendChild(b)});
+function ui(){var p=!v.paused&&!v.ended;dv.classList.toggle('pl',p);$('#dvpl').textContent=p?'❚❚':(v.ended?'↻':'▶');$('#dvpl').setAttribute('aria-label',p?'Pause':'Play');$('#dvp').textContent=v.ended?'↻':'▶'}
+function tu(){var t=v.currentTime,d=v.duration||0;$('#dvtm').textContent=fm(t)+' / '+fm(d);if(!seeking&&d)$('#dvr').value=t/d*1000;
+var c=-1,k=-1,i;for(i=0;i<CH.length;i++)if(t>=CH[i][0])c=i;for(i=0;i<CP.length;i++)if(t>=CP[i][0])k=CP[i][0]<=t?i:k;
+if(c!==lc){lc=c;[].forEach.call(cc.children,function(b,j){b.classList.toggle('on',j==c)})}
+if(k!==lp){lp=k;cap.innerHTML=k>=0?'<strong></strong><span></span>':'';if(k>=0){cap.firstChild.textContent=CP[k][1];cap.lastChild.textContent=CP[k][2]}}}
+['play','pause','ended'].forEach(function(e){v.addEventListener(e,ui)});v.addEventListener('timeupdate',tu);v.addEventListener('seeked',tu);
+v.addEventListener('loadedmetadata',function(){$('#dvd').textContent=fm(v.duration);tu()});
+v.addEventListener('error',function(){$('#dverr').style.display='flex'});v.querySelector('source').addEventListener('error',function(){$('#dverr').style.display='flex'});
+function tog(){v.paused||v.ended?(v.ended&&(v.currentTime=0),v.play()):v.pause()}
+vp.addEventListener('click',function(e){if(e.target.closest('#dverr'))return;tog()});$('#dvpl').onclick=tog;
+$('#dvr').addEventListener('input',function(){seeking=true;if(v.duration)v.currentTime=this.value/1000*v.duration});$('#dvr').addEventListener('change',function(){seeking=false});
+var wasPl=false,slot=document.createElement('div');dv.parentNode.insertBefore(slot,dv);slot.appendChild(dv);
+function setMin(m){dv.classList.toggle('min',m);var b=$('#dvm');b.innerHTML=m?'▢ <span>Restore</span>':'— <span>Minimise</span>';b.setAttribute('aria-expanded',!m);b.setAttribute('aria-label',m?'Restore video':'Minimise video');if(m){wasPl=!v.paused;v.pause()}else if(wasPl)v.play()}
+function setMax(m){if(m&&dv.classList.contains('min'))setMin(false);slot.style.minHeight=m?dv.offsetHeight+'px':'';dv.classList.toggle('max',m);document.body.classList.toggle('dvl',m);var b=$('#dvx');b.innerHTML=m?'✕ <span>Exit full view</span>':'⤢ <span>Maximise</span>';b.setAttribute('aria-label',m?'Exit full view':'Maximise video to fill the tab');if(m)dv.focus()}
+$('#dvm').onclick=function(){setMin(!dv.classList.contains('min'))};$('#dvx').onclick=function(){setMax(!dv.classList.contains('max'))};
+document.addEventListener('keydown',function(e){if(e.key=='Escape'&&dv.classList.contains('max'))setMax(false)});
+dv.addEventListener('keydown',function(e){var t=e.target.tagName;if(e.key==' '&&t!='BUTTON'&&t!='INPUT'){e.preventDefault();tog()}else if(t!='INPUT'&&(e.key=='ArrowRight'||e.key=='ArrowLeft'))v.currentTime=Math.max(0,v.currentTime+(e.key=='ArrowRight'?5:-5))});
+var auto=false,ap=false;if('IntersectionObserver' in window)new IntersectionObserver(function(en){var vis=en[0].intersectionRatio>=.5;if(vis&&!auto&&!dv.classList.contains('min')&&!matchMedia('(prefers-reduced-motion:reduce)').matches){auto=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(vis&&ap){ap=false;v.play().catch(function(){})}else if(!vis&&!v.paused&&!dv.classList.contains('max')){ap=true;v.pause()}},{threshold:[0,.5]}).observe(vp);
+ui();tu();})();
+</script>
 </body>
 </html>
