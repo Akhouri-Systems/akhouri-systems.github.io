@@ -1,0 +1,21 @@
+{
+ "nav_products": "PRODUTOS",
+ "nav_changelog": "NOVIDADES",
+ "nav_faq": "FAQ",
+ "nav_contact": "CONTATO",
+ "nav_support": "SUPORTE",
+ "hero_h1": "Construímos o que os outros <em>esqueceram de consertar.</em>",
+ "hero_sub": "Software rápido, portátil e privado para Windows e para a web.",
+ "hero_cta1": "Explorar produtos →",
+ "hero_cta2": "Experimente o APIC Studio ↗",
+ "hero_badge": "downloads totais em todos os produtos",
+ "stat_dl": "DOWNLOADS TOTAIS",
+ "stat_apps": "APPS PARA DESKTOP",
+ "statement": "Uma empresa de software independente.",
+ "h_products": "Quatro produtos.<br>Um padrão.",
+ "h_changelog": "Lançado &amp; próximos passos.",
+ "h_faq": "Perguntas.",
+ "h_contact": "Fale conosco.<br>Apoie o trabalho.",
+ "btn_download": "↓ Baixar",
+ "btn_details": "Detalhes →"
+}

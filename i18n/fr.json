@@ -1,0 +1,21 @@
+{
+ "nav_products": "PRODUITS",
+ "nav_changelog": "NOUVEAUTÉS",
+ "nav_faq": "FAQ",
+ "nav_contact": "CONTACT",
+ "nav_support": "SUPPORT",
+ "hero_h1": "Nous construisons ce que les autres <em>ont oublié de réparer.</em>",
+ "hero_sub": "Des logiciels rapides, portables et respectueux de la vie privée pour Windows et le web.",
+ "hero_cta1": "Découvrir les produits →",
+ "hero_cta2": "Essayer APIC Studio ↗",
+ "hero_badge": "téléchargements au total, tous produits confondus",
+ "stat_dl": "TÉLÉCHARGEMENTS TOTAUX",
+ "stat_apps": "APPLIS DE BUREAU",
+ "statement": "Une entreprise de logiciels indépendante.",
+ "h_products": "Quatre produits.<br>Une seule exigence.",
+ "h_changelog": "Livré et à venir.",
+ "h_faq": "Questions.",
+ "h_contact": "Parlons-nous.<br>Soutenez le projet.",
+ "btn_download": "↓ Télécharger",
+ "btn_details": "Détails →"
+}
