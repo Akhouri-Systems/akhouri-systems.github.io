@@ -63,7 +63,7 @@
  "faq-source.q": "Apakah ini open source? Apa lisensinya?",
  "faq-source.a": "Unduhan, catatan rilis, dan dokumentasi tersedia di github.com/Akhouri-Systems. ASNIPP gratis untuk penggunaan pribadi, pendidikan, dan komersial dan boleh dibagikan tanpa modifikasi, tetapi tidak boleh dijual, dimodifikasi, atau direkayasa balik. Untuk ATLOCK dan APIC, periksa lisensi di dalam unduhan atau repositori, atau tanyakan kepada kami lewat email.",
  "faq-company.q": "Siapa di balik Akhouri Systems?",
- "faq-company.a": "Akhouri Systems adalah perusahaan perangkat lunak independen yang berbasis di India, didirikan dan dijalankan oleh Akhouri Anmol Kumar, yang membuat produk-produknya sebagai pengembang tunggal.",
+ "faq-company.a": "Akhouri Systems adalah perusahaan perangkat lunak independen yang berbasis di India.",
  "faq-mac.q": "Apakah ada versi Mac atau ponsel?",
  "faq-mac.a": "ATLOCK dan ASNIPP hanya untuk Windows. APIC memiliki build Windows dan Linux, dan macOS direncanakan. Untuk ponsel atau perangkat apa pun yang memiliki browser, gunakan APIC Studio.",
  "faq-a-what.q": "Apa itu ATLOCK?",
