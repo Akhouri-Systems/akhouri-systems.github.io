@@ -15,5 +15,7 @@
  "u_month": "{n} mois",
  "u_months": "{n} mois",
  "u_year": "{n} an",
- "u_years": "{n} ans"
+ "u_years": "{n} ans",
+ "nav_leadership": "Direction",
+ "btn_profile": "Voir le profil"
 }

@@ -15,5 +15,7 @@
  "u_month": "{n} мес.",
  "u_months": "{n} мес.",
  "u_year": "{n} г.",
- "u_years": "{n} г."
+ "u_years": "{n} г.",
+ "nav_leadership": "Руководство",
+ "btn_profile": "Смотреть профиль"
 }
