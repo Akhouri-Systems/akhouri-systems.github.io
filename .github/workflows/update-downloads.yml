@@ -40,8 +40,8 @@ jobs:
             TOTAL=$((TOTAL + COUNT))
           done
 
-          # Permanent correction: 105 real downloads lost when a repo was deleted/re-uploaded
-          OFFSET=105
+          # Permanent correction: 418 real downloads lost when repos were deleted/re-uploaded
+          OFFSET=418
           TOTAL=$((TOTAL + OFFSET))
 
           # Manual Microsoft Store count (sum of all apps), edited by hand in microsoft-downloads.json
